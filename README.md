@@ -1,6 +1,6 @@
 <!-- ============================================= -->
 <!--        GITHUB PROFILE README — EDIGA CHARAN   -->
-<!--  Tip: Replace links/text in <!-- --> comments  -->
+<!--  Tip: Replace links/text in <!-- --> 
 <!-- ============================================= -->
 
 <h1 align="center">Hi 👋, I'm Ediga Charan</h1>
